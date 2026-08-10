@@ -1,0 +1,113 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+.line1-container {
+  background-color: #03004e; /* Deep navy blue background */
+  color: #ffffff;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  width: 100%;
+  padding: 32px 48px;
+  box-sizing: border-box;
+  
+}
+
+.line1-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+/* Left Section */
+.line1-left {
+  border-left: 2px solid #ffffff;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.line1-subtitle {
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #e0e0e0;
+}
+
+.line1-title {
+  font-size: 1.85rem;
+  font-weight: 800;
+  margin: 0;
+  line-height: 1.2;
+  color: #ffffff;
+}
+
+.line1-accent {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #ee5911; /* Vibrant orange accent */
+  margin: 0;
+}
+
+/* Right Section */
+.line1-right {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  flex-shrink: 0;
+}
+
+.metric-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.metric-icon {
+  font-size: 1.25rem;
+  color: #ffffff;
+}
+
+.metric-highlight {
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.metric-label {
+  font-size: 1.05rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.metric-divider {
+  width: 1px;
+  height: 32px;
+  background-color: rgba(255, 255, 255, 0.25);
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .line1-content {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .line1-right {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .metric-divider {
+    display: none;
+  }
+}
